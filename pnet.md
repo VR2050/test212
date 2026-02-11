@@ -1431,8 +1431,12 @@ impl From<std::io::Error> for NetworkError {
         NetworkError::InterfaceError(err.to_string())
     }
 }
+
+
 ```
 
 ## 总结
 
 pnet 是一个功能强大的 Rust 网络编程库，特别适合需要底层网络访问的应用场景。通过合理使用其提供的模块和功能，可以构建高性能的网络工具和应用。在使用时，请注意平台差异和权限要求，并遵循 Rust 的安全编程实践。
+
+![](assets/bfd02db0-76eb-4812-864f-24b4e00b4d43.png)
